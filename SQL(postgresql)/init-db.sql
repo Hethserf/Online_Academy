@@ -1,3 +1,4 @@
+--Create Database and Tables
 CREATE SCHEMA IF NOT EXISTS onlineAcademy;
 
 CREATE TABLE IF NOT EXISTS students(
